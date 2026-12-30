@@ -153,7 +153,7 @@ The North Eastern Himalayan region (provinces 2D, 9A and 9B) was divided into **
 | Oscillating Hot Spot | 0 | 0 % |
 | **Total** | **40,559** | **100 %** |
 
-![Emerging Hot Spot Analysis of forest loss in North East India, 2001–2025](outputs/northeast/ne_eha_final_map.png)
+![Emerging Hot Spot Analysis of forest loss in North East India, 2001–2025](images/ne_eha_final_map.png)
 
 ### Key findings
 
